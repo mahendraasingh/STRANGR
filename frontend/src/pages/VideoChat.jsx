@@ -6,7 +6,7 @@ import { useNavigate } from 'react-router-dom';
 import { RippleButton } from '../components/RippleButton';
 import { AnimatedThemeToggle } from '../components/ui/animated-theme-toggle';
 
-const VideoChat = ({ user, setUser }) => {
+const VideoChat = () => {
   const navigate = useNavigate();
   const { 
     localVideoRef, 
@@ -60,12 +60,6 @@ const VideoChat = ({ user, setUser }) => {
     }
   };
 
-  const handleLogout = () => {
-    localStorage.removeItem('strangr_user');
-    setUser(null);
-    navigate('/');
-  };
-
   return (
     <div style={{ height: '100vh', display: 'flex', flexDirection: 'column', padding: '20px' }}>
       
@@ -75,11 +69,7 @@ const VideoChat = ({ user, setUser }) => {
           <span style={{ color: 'var(--primary)' }}>Str</span>angr
         </h2>
         <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
-          <span style={{ color: 'var(--text-muted)' }}>Logged in as {user.name}</span>
           <AnimatedThemeToggle />
-          <RippleButton className="btn btn-glass" onClick={handleLogout} style={{ padding: '8px 16px', fontSize: '14px' }}>
-            Logout
-          </RippleButton>
         </div>
       </header>
 

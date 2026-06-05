@@ -24,7 +24,7 @@ const LandingPage = () => {
         </h1>
 
         {/* Action Button */}
-        <div onClick={() => navigate('/auth')}>
+        <div onClick={() => navigate('/chat')}>
           <StarButton lightColor="#FAFAFA" duration={2} borderWidth={2} className="cursor-pointer font-bold text-2xl px-12 py-6 shadow-2xl">
             Start Match
           </StarButton>
