@@ -65,7 +65,7 @@ export const useWebRTC = () => {
           localVideoRef.current.srcObject = stream;
         }
 
-        const newSocket = io('http://127.0.0.1:5000');
+        const newSocket = io('https://strangr-s26r.onrender.com');
         socketRef.current = newSocket;
         setSocket(newSocket);
 
